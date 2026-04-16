@@ -13,6 +13,11 @@ package com.project.runner;
     public class TestRunner extends AbstractTestNGCucumberTests {
         
         @Test(priority = 0)
+        public void runUserstory() {
+            runCucumberFeature("src/test/resources/com/mashreq/features/UserStory.feature");
+        }
+    
+    @Test(priority = 1)
         public void runTestcases() {
             runCucumberFeature("src/test/resources/com/mashreq/features/TestCases.feature");
         }
