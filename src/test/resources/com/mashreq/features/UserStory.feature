@@ -23,3 +23,15 @@ Feature: UserStory
       | Vendor B     | Item 3, Item 4   | PO12346     | 3          |
       | Vendor C     | Item 5, Item 6   | PO12347     | 2          |
       | Vendor D     | Item 7           | PO12348     | 1          |
+      
+@verify-roles-list-test
+Scenario Outline: Verify Roles List is Displayed
+  When the user navigates to User Management
+  And the user observes the roles table
+  Then the roles list should be displayed
+  And at least one role is visible
+
+Examples:
+  | Role Name | Type   | Status | Actions |
+  | Admin     | Full   | Active | Edit    |
+  | User      | Limited| Active | View    |
